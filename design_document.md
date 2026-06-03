@@ -128,4 +128,4 @@ The system supports the following core features, with input/output specification
 - **Precision Loss**: u64 cents assumes <10^18 price; for crypto/high-precision, use bigints (external crate, violates std lib).
 - **Testing Gaps**: Current tests basic; risk of edge cases in matching (e.g., multiple levels). Add property testing.
 - **Scalability Limit**: In-memory only; for production, risk of OOM with millions of orders; add snapshotting.
-- **Security**: Panic on invalid input DoS risk; change to Result for robustness. No input sanitization for IDs.
+- **Security**: Panic on invalid input DoS risk; changes to Result for robustness. No input sanitization for IDs.
